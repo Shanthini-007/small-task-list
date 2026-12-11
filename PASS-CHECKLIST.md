@@ -1,0 +1,4 @@
+- [x] Connect the Add button or form to add nonblank text.
+- [x] Add a Delete action for each task.
+- [x] Use the supplied save/load helper after changes.
+- [x] Refresh and show that saved tasks return.
